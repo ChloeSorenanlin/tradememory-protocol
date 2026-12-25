@@ -239,3 +239,12 @@ See [Contributing Guide](.github/CONTRIBUTING.md) · [Security Policy](.github/S
 MIT, see [LICENSE](LICENSE). The optional `proxy` extra installs [Mnemox Control](https://github.com/mnemox-ai/mnemox-control), whose engine is AGPL-3.0-only (a commercial license is available); TradeMemory itself stays MIT. For educational and research purposes only. Not financial advice.
 
 <div align="center">Built by <a href="https://mnemox.ai">Mnemox</a></div>
+
+
+## 💡 Notes
+For research & learning only. Model outputs are not guaranteed correct.
+## 🤝 Contributing
+PRs for prompt optimization and bug fixes are welcome.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
